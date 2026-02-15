@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.env
+.env.local
+*.db
+*.log
+logs/
+backups/
+.DS_Store
+.git
+.gitignore
